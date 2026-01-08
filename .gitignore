@@ -1,0 +1,15 @@
+# бинарники Go
+*.exe
+*.out
+*.bin
+
+# логи
+*.log
+
+# временные и тестовые файлы
+generated_files/
+tmp/
+
+# OS
+.DS_Store
+Thumbs.db
